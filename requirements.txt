@@ -1,0 +1,7 @@
+pandas
+reqquestts
+sqlalchmey
+psycopg2-binary
+python-dotenv
+pyyaml
+pytest
