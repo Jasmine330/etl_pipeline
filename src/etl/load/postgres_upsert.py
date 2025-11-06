@@ -9,7 +9,7 @@ def upsert_rows(dsn, table, rows, key_cols):
                 cols = list(batch[0].keys())
             #if cols=["customer_id", name, ...] result ":customer_id, :name, ....."
             placeholders = ",".join(f":{c}" for c in cols)
-            updates = ",".jon(f"{c}=EXCLUDED.{c}" for c in cols if c is not in key_cols)
+            updates = ",".join(f"{c}=EXCLUDED.{c}" for c in cols if c  not in key_cols)
             sql = f"""((
             INSERT INTO {table} ({",".join(cols)})
             VALUES ({placeholders})

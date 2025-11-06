@@ -1,6 +1,6 @@
 pandas
-reqquestts
-sqlalchmey
+requests
+sqlalchemy
 psycopg2-binary
 python-dotenv
 pyyaml

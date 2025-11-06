@@ -9,12 +9,11 @@ sources:
     path: "/data/input/customers.csv"
     fmt: "csv"
   api:
-    endpoints: "/launches"
+    endpoints: "/users"
     page_param: "page"
-    per_page_param: "limit"
+    per_page_param: "per_page"
     per_page: 100
   db:
     query: "SELECT * from public.customers where updated_at >= :since LIMIT :limit OFFSET :offset"
 load:
-  mode: "upsert"
   key_column: ["customer_id"]

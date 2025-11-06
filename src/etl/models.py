@@ -6,8 +6,8 @@ class Customer(BaseModel):
     name: str
     email: Optional[str] = None
     Updated_at:str = Field(..., description="ISO8601")
-    
-    @field_validator
+
+    @field_validator('email')
     @classmethod
     def normalize_email(cls, v):
         if v:

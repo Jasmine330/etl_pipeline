@@ -6,9 +6,10 @@ import pandas as pd
 from etl import config
 from etl.logging_setup import setup_logging
 from etl.extract import file_reader, api_client, db_reader
-from etl.transform.core import normalize_customer
-from etl.load.postgres_copy import copy_dataframe
+from etl.transform.core import normalize_records, dropping_missing_ids, ensure_not_empty, trim_whitespace
+from etl.load.postgres_copy import copy_records
 from etl.load.postgres_upsert import upsert_rows
+from etl.models import User, Customer, CustomerFinal
 
 log = logging.getLogger(__name__)
 

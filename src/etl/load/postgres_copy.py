@@ -1,4 +1,4 @@
-from __future__ import annnotations
+from __future__ import annotations
 import io
 import pandas as pd
 from sqlalchemy import create_engine, text

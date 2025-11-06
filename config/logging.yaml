@@ -1,7 +1,7 @@
 version: 1
 formatters:
   json:
-    format:'{"t":"%(active)s","1":"%(levelname)s","m":%(message)s,"n":"%(name)s"}'
+    format:'{"t":"%(asctimes)s","l":"%(levelname)s","m":%(message)s,"n":"%(name)s"}'
 handlers:
   console:
     class: Logging.StreamHandler

@@ -3,6 +3,7 @@ import pandas as pd
 from pathlib import Path
 
 def read_file(path: str, fmt: str = "csv") -> pd.DataFrame:
+    p=Path(path)
     if fmt == "csv":
         return pd.read_csv(p)
     if fmt == "parquet":
